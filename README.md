@@ -20,67 +20,106 @@ Abduction is a type of reasoning that explains observed phenomena by identifying
 + getting to know the CATS solver (structure, classes, workflow) - February 2026
 + implementing/debugging the first version of the new algorithm - March 2026
 + implementing optimisations (blocking) of the algorithm and experimenting with alternative versions + creating unit tests + testing - April and May 2026
++ writing the State of the art theoretica background of the thesis - Summer 2026
++ implementing 3 versions of the MARCO algorithm - original/ reverse approach with modular Grow and Shrink + testing - September and October 2026
++ adding MARCO specific parameters to the level logs, writing the text of the thesis about the implementation of the algorithm - November 2026
++ testing the 3 versions of the MARCO algorithm on the LUBM dataset - December 2026
 
 ### Detailed calendar of completed tasks:
-+ **November 13-20**
++ **November 13-20 2025**
   - Studying literature - description logics (syntax, semantics, reasoning)
-+ **November 20-27**
++ **November 20-27 2025**
   - Studying ontologies
   - Getting familiar with Protege tool
-+ **November 27 - December 4**
++ **November 27 - December 4 2025**
   - Studying literature - abduction
-+ **December 4-11**
++ **December 4-11 2025**
   - Studying MHS algorithm (for abduction)
-+ **December 11-18**
++ **December 11-18 2025**
   - Studying variants of MHS algorithm (HST, RCT)
-+ **December 18- February 18**
++ **December 18 2025- February 18 2026**
   - Studying MARCO algorithm
   - Getting familiar with CATS solver - running code on different inputs
-+ **February 18-25**
++ **February 18-25 2026**
   - Writing pseudocode - MARCO for abduction
   - Starting implementing MARCO algorithm in CATS solver
-+ **February 25 - March 11**
++ **February 25 - March 11 2026**
   - Implementing the first version of MARCO
   - Incorporating the implementation into the CATS solver
-+ **March 11-18**
++ **March 11-18 2026**
   - Debugging and testing the first version of MARCO
   - Proposing and researching possible data structures for MARCO - e.g. bitmap
-+ **March 18-25**
++ **March 18-25 2026**
    - Implementing filtering of non-minimal explanations to MARCO
    - Testing on multiple smaller inputs
-+ **March 25 - April 1**
++ **March 25 - April 1 2026**
    - Improving MARCO - removing the generation of permutations of the same subclass
    - Implementing subset/superset checks
- + **April 1-8**
+ + **April 1-8 2026**
      - Debugging subset checks
      - Adding MARCO switch to the solver
-+ **April 8-22**
++ **April 8-22 2026**
   - Creating unit tests
   - Studying classes BitSet and BitInteger
   - Creating the template of the thesis in latex
-+ **April 22-29**
++ **April 22-29 2026**
    - Creating a webpage for the Project seminar
    - Updating the algorithm, so it uses type BitSet
-+ **April 29 - May 6**
++ **April 29 - May 6 2026**
     - Creating a presentation for the Project seminar
     - Finalizing the thesis template
     - Implementing blocking and pruning in the algorithm
-+  **May 6-13**
++  **May 6-13 2026**
    - Finalizing the presentation
-   - Starting implementing an alternative order (biggest to smallest) of the subset enumeration
-  
-### Calendar of planned tasks:
-+ designing and implementing various versions of the algorithm 
-+ testing the versions of the algorithm on multiple inputs
-+ evaluate the performance of the algorithm
-+ compare the performance to other methods
+   - Starting implementing the reverse order (biggest to smallest) of the subset enumeration
++  **Summer 2026**
+   - Writing the State of the art (DLs, abduction, existing algorithms etc.) part of the thesis
+   - Working on the reverse order implementation
++  **September 23-30 2026**
+   - Merging the updated main branch into the MARCO branch
+   - Fixing conflicts and bugs (e.g. not including required depth parameter for MARCO)
+   - Running unit tests
++  **September 30 - October 7 2026**
+   - Merging the updated main branch into the MARCO branch
+   - Fixing conflicts and bugs (e.g. not including required depth parameter for MARCO)
+   - Running LUBM unit tests
++  **October 7-14 2026**
+   - Implementing basic Shrink and Grow functions for the MARCO algorithm
++  **October 14-21 2026**
+   - Implementing linear Shrink and Shrink using QXP for MARCO algorithm
+   - Separating Shrink and Grow to individual classes, so the code is more modular
++  **October 21-28 2026**
+   - Creating 3 versions of MARCO: orginal MARCO with linear Grow, reverse MARCO with linear Grow and linear Shrink, reverse MARCO with linear Grow and QXP Shrink
+   - Adding switches for the different algorithms
++  **October 28 - November 4 2026**
+   - Adding alternative names for MARCO algorithms for the switches
+   - Examining how level logs work for the MARCO algorithm in the CATS solver
++  **November 4-11 2026**
+   - Adding new parameters (specific for MARCO) to the level logs
++  **November 11-18 2026**
+   - Writing text about the implementation of the algorithm
+   - Planning how random MARCO could be implemented
++  **November 18-23 2026**
+   - Setting optimalization parameters for the MARCO algorithm
+   - Merging the MARCO code with logs for memory measurements
++  **November 23 - December 2 2026**
+   - Fixing conflicts and bugs in the merged codebase
+   - Updating this webpage
+   - Creating the presentation
++  **December 2-9 2026**
+  -
 
+### Calendar of planned tasks:
++ testing the versions of the algorithm on multiple inputs
++ possibly implementing 2 more versions of MARCO
++ evaluating the performance of the algorithm
++ comparing the performance to other methods
 
 The implementation is available as part of the [CATS solver](https://github.com/Comenius-Abduction-Team/CATS-Abduction-Solver/tree/marco).
 
-PDF version of the thesis: [master thesis](master_thesis.pdf)
+PDF version of the thesis: [master thesis](master_thesis.pdf) - change PDF
 
-PDF version of the presentation: [presentation](prezentacia.pdf)
+PDF version of the presentation: [presentation](prezentacia.pdf) - change PDF
 
 Literature:
 1. Elsenbroich, C., et al., 2006. A case for abductive reasoning over ontologies. In OWLED. Vol. 216 of CEUR-WS
