@@ -20,9 +20,9 @@ Abduction is a type of reasoning that explains observed phenomena by identifying
 + getting to know the CATS solver (structure, classes, workflow) - February 2026
 + implementing/debugging the first version of the new algorithm - March 2026
 + implementing optimisations (blocking) of the algorithm and experimenting with alternative versions + creating unit tests + testing - April and May 2026
-+ writing the State of the art theoretica background of the thesis - Summer 2026
++ writing the State of the art (theoretical background) part of the thesis - Summer 2026
 + implementing 3 versions of the MARCO algorithm - original/ reverse approach with modular Grow and Shrink + testing - September and October 2026
-+ adding MARCO specific parameters to the level logs, writing the text of the thesis about the implementation of the algorithm - November 2026
++ adding MARCO specific parameters to the level logs, writing the text about the implementation of the algorithm - November 2026
 + testing the 3 versions of the MARCO algorithm on the LUBM dataset - December 2026
 
 ### Detailed calendar of completed tasks:
