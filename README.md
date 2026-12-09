@@ -107,7 +107,9 @@ Abduction is a type of reasoning that explains observed phenomena by identifying
    - Updating this webpage
    - Creating the presentation
 +  **December 2-9 2026**
-  -
+  - Finishing the presentation
+  - Adding pseudocode and tables into the text of the thesis
+  - Generating inputs for evaluation
 
 ### Calendar of planned tasks:
 + testing the versions of the algorithm on multiple inputs
