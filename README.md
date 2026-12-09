@@ -107,14 +107,15 @@ Abduction is a type of reasoning that explains observed phenomena by identifying
    - Updating this webpage
    - Creating the presentation
 +  **December 2-9 2026**
-  - Finishing the presentation
-  - Adding pseudocode and tables into the text of the thesis
-  - Generating inputs for evaluation
+   - Finishing the presentation
+   - Adding pseudocode and tables into the text of the thesis
+   - Generating inputs for evaluation
+
 
 ### Calendar of planned tasks:
 + testing the versions of the algorithm on multiple inputs
 + possibly implementing 2 more versions of MARCO
-+ evaluating the performance of the algorithm
++ evaluating the performance of the different versions of MARCO
 + comparing the performance to other methods
 
 The implementation is available as part of the [CATS solver](https://github.com/Comenius-Abduction-Team/CATS-Abduction-Solver/tree/marco).
